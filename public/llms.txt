@@ -35,6 +35,7 @@ software, AI, integrations, digital products and experiments.
 - [VBSell](https://vbsell.com): omnichannel platform for service and commercial operations
 - [BuilderMonitor](https://buildermonitor.cloud.escodoo.com): operational intelligence for construction — schedule, cost and field data above the ERP
 - [Deepze](https://deepze.ai): private enterprise AI with chat and copilots over the company knowledge base, RAG inside the client infrastructure
+- [Hermes Bot](https://github.com/ID42Studio/hermes-bot): open-source desktop and Android client for a self-hosted Hermes Agent gateway, with a continuous conversation and an avatar that moves while the bot works
 
 ## Labs
 ID42 Labs is the studio's applied research and prototyping practice: agents and multi-agent systems,
