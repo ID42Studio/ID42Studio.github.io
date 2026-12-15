@@ -30,7 +30,7 @@ export const en: SiteContent = {
     secondaryHref: "#solutions",
     support: "Engineering · Intelligence · Products",
     proofLabel: "In production",
-    proof: ["VBSell", "BuilderMonitor", "Deepze"],
+    proof: ["VBSell", "BuilderMonitor", "Deepze", "Hermes Bot"],
     chips: ["ERP", "API", "AI agent"],
     console: {
       title: "ID42 / execution.engine",
@@ -465,6 +465,20 @@ export const en: SiteContent = {
         linkLabel: "deepze.ai",
         accent: "violet",
       },
+      {
+        name: "Hermes Bot",
+        monogram: "HB",
+        category: "Open-source client · Hermes Agent",
+        problem:
+          "Anyone already running a Hermes Agent gateway has no desktop and Android client built to talk to the bots.",
+        solution:
+          "A client for Linux, Windows, macOS and Android, with a continuous conversation and an avatar that moves while the bot works.",
+        capabilities: ["Open source", "Tauri", "Desktop", "Android"],
+        status: "In production · 0.7.0",
+        url: "https://github.com/ID42Studio/hermes-bot",
+        linkLabel: "hermes-bot",
+        accent: "blue",
+      },
     ],
     note: "Links and status verified. No mockups.",
   },
@@ -496,7 +510,7 @@ export const en: SiteContent = {
     ],
     stats: [
       { value: "25+", label: "years in management and ERP systems" },
-      { value: "3", label: "own products in production" },
+      { value: "4", label: "own products in production" },
       { value: "OCA", label: "active ecosystem contribution" },
     ],
   },
